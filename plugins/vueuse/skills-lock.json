@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "vueuse-functions": {
       "source": "vueuse/skills",
       "sourceType": "github",
       "skillPath": "skills/vueuse-functions/SKILL.md",
-      "computedHash": "70b65fb127323568380de490290eaf195b165da23c1f4fa27df10b386ca0dab2"
+      "computedHash": "b7bae7036f6c72cdd2c0ccd6ad569725c76cf15e7e6bf4bccbfe9f6ea09f373a",
+      "commit": "1d68392e1c11b29cfbe95bb116e49889f260eb00"
     }
   }
 }

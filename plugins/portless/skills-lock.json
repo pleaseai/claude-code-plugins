@@ -5,7 +5,8 @@
       "source": "vercel-labs/portless",
       "sourceType": "github",
       "skillPath": "skills/portless/SKILL.md",
-      "computedHash": "ef84ea7237ff122430e38033c9568560a7cf031d5d16f3284d1128421d273a14"
+      "computedHash": "13bc1e33f01e4a3c40d3791e4b4eebfd9b0cd0ba017dffa11c42514e0a7ac654",
+      "commit": "83ed9d00cfdf352ea5056d31e9da774868c857c7"
     }
   }
 }
