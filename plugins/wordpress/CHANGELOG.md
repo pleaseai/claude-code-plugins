@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.7](https://github.com/pleaseai/claude-code-plugins/compare/wordpress-v1.2.6...wordpress-v1.2.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* update vendored skills to latest versions ([#313](https://github.com/pleaseai/claude-code-plugins/issues/313)) ([adcf63b](https://github.com/pleaseai/claude-code-plugins/commit/adcf63bbc12475256765ede316ce5cd1917c4492))
+
 ## [1.2.6](https://github.com/pleaseai/claude-code-plugins/compare/wordpress-v1.2.5...wordpress-v1.2.6) (2026-11-13)
 
 

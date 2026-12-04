@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.7](https://github.com/pleaseai/claude-code-plugins/compare/workflow-sdk-v1.3.6...workflow-sdk-v1.3.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* update vendored skills to latest versions ([#311](https://github.com/pleaseai/claude-code-plugins/issues/311)) ([7b896a8](https://github.com/pleaseai/claude-code-plugins/commit/7b896a8670fbcadceb6541ccaa17e38c2b301960))
+* update vendored skills to latest versions ([#313](https://github.com/pleaseai/claude-code-plugins/issues/313)) ([adcf63b](https://github.com/pleaseai/claude-code-plugins/commit/adcf63bbc12475256765ede316ce5cd1917c4492))
+
 ## [1.3.6](https://github.com/pleaseai/claude-code-plugins/compare/workflow-sdk-v1.3.5...workflow-sdk-v1.3.6) (2026-11-13)
 
 

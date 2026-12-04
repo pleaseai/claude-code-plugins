@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/pleaseai/claude-code-plugins/compare/deno-v1.1.2...deno-v1.1.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* update vendored skills to latest versions ([#313](https://github.com/pleaseai/claude-code-plugins/issues/313)) ([adcf63b](https://github.com/pleaseai/claude-code-plugins/commit/adcf63bbc12475256765ede316ce5cd1917c4492))
+
 ## [1.1.2](https://github.com/pleaseai/claude-code-plugins/compare/deno-v1.1.1...deno-v1.1.2) (2026-11-02)
 
 

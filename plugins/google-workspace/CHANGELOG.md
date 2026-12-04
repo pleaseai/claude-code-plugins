@@ -1,5 +1,12 @@
 # @googleworkspace/cli
 
+## [1.4.3](https://github.com/pleaseai/claude-code-plugins/compare/google-workspace-v1.4.2...google-workspace-v1.4.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* update vendored skills to latest versions ([#313](https://github.com/pleaseai/claude-code-plugins/issues/313)) ([adcf63b](https://github.com/pleaseai/claude-code-plugins/commit/adcf63bbc12475256765ede316ce5cd1917c4492))
+
 ## [1.4.2](https://github.com/pleaseai/claude-code-plugins/compare/google-workspace-v1.4.1...google-workspace-v1.4.2) (2026-11-02)
 
 
