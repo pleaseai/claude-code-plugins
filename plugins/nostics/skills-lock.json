@@ -5,13 +5,15 @@
       "source": "vercel-labs/nostics",
       "sourceType": "github",
       "skillPath": "skills/add-diagnostic/SKILL.md",
-      "computedHash": "aa93fa5465c5e0cc60bc0cb3c36d87516722239fc58fd1d91f121d1b2842848e"
+      "computedHash": "fa94bdde529e25d83bd62232f7045d97cbe516a22593fa5b992517e4dcd48cbd",
+      "commit": "ab17e3826a04db2be5d9f8b21f27df95e638b4fe"
     },
     "nostics": {
       "source": "vercel-labs/nostics",
       "sourceType": "github",
       "skillPath": "skills/nostics/SKILL.md",
-      "computedHash": "77c832535ccfbede8e265ee8f7cdfe0d945d3d5b12f4353d6afa2704387e231b"
+      "computedHash": "04d3856ce50be9cb77b845bef13fd76415d1860b8121f261154c0cb91a0a6a38",
+      "commit": "ab17e3826a04db2be5d9f8b21f27df95e638b4fe"
     }
   }
 }

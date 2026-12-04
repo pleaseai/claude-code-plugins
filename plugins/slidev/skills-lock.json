@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "slidev": {
       "source": "slidevjs/slidev",
       "sourceType": "github",
       "skillPath": "skills/slidev/SKILL.md",
-      "computedHash": "bd437b2aadeb76032cd4c0c1fb0bf25971f925a77ba14f7a6a9aa0b77979581f"
+      "computedHash": "e16fe3f6e5c5d5ad1c156ca9250d89b455aed2663b9482e9dbdf59a4ea8c2364",
+      "commit": "dd05e1d93e4fd1aa23ff68714f25886abac92be2"
     }
   }
 }
