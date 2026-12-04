@@ -100,6 +100,11 @@ Official Slack plugin — work with your Slack workspace through the hosted Slac
 
 **Install:** `/plugin install slack@pleaseai` | **Repository:** [slackapi/slack-skills-plugin](https://github.com/slackapi/slack-skills-plugin)
 
+#### LogBrew
+Official LogBrew plugin: error tracking, logs, APM, and product analytics your AI agent can read through the hosted LogBrew MCP server, plus 4 skills to debug a production error, add error tracking to an app, read product analytics, and check a release. Generous free tier, no card needed.
+
+**Install:** `/plugin install logbrew@pleaseai` | **Repository:** [LogBrewCo/skills](https://github.com/LogBrewCo/skills/tree/main/plugins/logbrew)
+
 #### ASK
 ASK (Agent Skills Kit) — AI agent skills for managing library documentation registry entries.
 
@@ -626,6 +631,7 @@ Once the marketplace is added (or files copied), the following plugins are avail
 /plugin install firecrawl@pleaseai
 /plugin install bowmark@pleaseai
 /plugin install slack@pleaseai
+/plugin install logbrew@pleaseai
 /plugin install ask@pleaseai
 
 # Built-in plugins
