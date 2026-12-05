@@ -1022,7 +1022,7 @@
       "relevance": {
         "topic": "LogBrew",
         "signals": {
-          "hosts": ["logbrew.co", "api.logbrew.co"],
+          "hosts": ["logbrew.co", "mcp.logbrew.co", "api.logbrew.co"],
           "manifestDeps": [
             {
               "file": "[/\\\\]package\\.json$",
