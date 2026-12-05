@@ -1003,6 +1003,36 @@
       }
     },
     {
+      "name": "logbrew",
+      "description": "Official LogBrew plugin: error tracking, logs, APM, and product analytics your AI agent can read through the hosted LogBrew MCP server, plus 4 skills to debug a production error, add error tracking to an app, read product analytics, and check a release. Generous free tier, no card needed",
+      "category": "monitoring",
+      "keywords": ["logbrew", "error-tracking", "error-monitoring", "logs", "apm", "product-analytics", "mcp", "ai-agents"],
+      "tags": ["mcp", "monitoring", "skills"],
+      "source": {
+        "source": "git-subdir",
+        "url": "LogBrewCo/skills",
+        "path": "plugins/logbrew",
+        "ref": "main"
+      },
+      "author": {
+        "name": "LogBrew",
+        "url": "https://logbrew.co"
+      },
+      "homepage": "https://logbrew.co/?utm_source=claude-code-plugins&utm_medium=integration",
+      "relevance": {
+        "topic": "LogBrew",
+        "signals": {
+          "hosts": ["logbrew.co", "mcp.logbrew.co", "api.logbrew.co"],
+          "manifestDeps": [
+            {
+              "file": "[/\\\\]package\\.json$",
+              "pattern": "\"@logbrew/[a-z0-9-]+\"\\s*:"
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "revenuecat",
       "description": "Configure RevenueCat projects, apps, products, entitlements, and offerings directly from Claude Code. Manage your in-app purchase backend without leaving your development workflow.",
       "category": "development",

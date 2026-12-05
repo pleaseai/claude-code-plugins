@@ -715,6 +715,20 @@
       "category": "Monitoring"
     },
     {
+      "name": "logbrew",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/LogBrewCo/skills.git",
+        "path": "./plugins/logbrew",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Monitoring"
+    },
+    {
       "name": "revenuecat",
       "source": {
         "source": "url",
