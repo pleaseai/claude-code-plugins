@@ -145,6 +145,7 @@ const agent = new Agent({
 ```typescript
 // 1. Configure storage
 const storage = new PostgresStore({
+  id: "pg-storage",
   connectionString: process.env.DATABASE_URL,
 });
 
@@ -160,13 +161,18 @@ const memory = new Memory({
 // 3. Assign memory to agent
 const agent = new Agent({
   id: "chat-agent",
+  name: "Chat Agent",
+  instructions: "You are a helpful assistant.",
+  model: "openai/gpt-6.2-sol",
   memory,
 });
 
 // 4. Use consistent threadId
 await agent.generate("Hello", {
-  threadId: "user-123-conversation", // Same threadId for entire conversation
-  resourceId: "user-123",
+  memory: {
+    thread: "user-123-conversation", // Same thread for entire conversation
+    resource: "user-123",
+  },
 });
 ```
 
@@ -220,8 +226,13 @@ const result = await run.start({ inputData: { data: "test" } });
 **Solutions**:
 
 ```typescript
+const stateSchema = z.object({ counter: z.number().optional() });
+
 const step1 = createStep({
   id: "step1",
+  inputSchema: z.object({}),
+  outputSchema: z.object({ result: z.string() }),
+  stateSchema,
   execute: async ({ state, setState }) => {
     // Update state
     await setState({ ...state, counter: (state.counter || 0) + 1 });
@@ -232,6 +243,9 @@ const step1 = createStep({
 // Access state in subsequent steps
 const step2 = createStep({
   id: "step2",
+  inputSchema: z.object({ result: z.string() }),
+  outputSchema: z.object({ result: z.string() }),
+  stateSchema,
   execute: async ({ state }) => {
     console.log(state.counter); // Access updated state
     return { result: "complete" };
@@ -317,6 +331,7 @@ ZodError: Expected string, received number
 ```typescript
 const tool = createTool({
   id: "my-tool",
+  description: "Greets a person by name",
   inputSchema: z.object({
     name: z.string(),
     age: z.number().optional(), // Make optional fields explicit
@@ -350,24 +365,28 @@ await tool.execute({ age: 30 }); // ERROR: name is required
 ```typescript
 const approvalTool = createTool({
   id: "approval",
+  description: "Requests human approval before continuing",
   inputSchema: z.object({ request: z.string() }),
   outputSchema: z.object({ approved: z.boolean() }),
   suspendSchema: z.object({ requestId: z.string() }),
   resumeSchema: z.object({ approved: z.boolean() }),
   execute: async (input, context) => {
-    if (!context.resumeData) {
+    // Running in a workflow; use context.agent when an agent calls the tool
+    const workflowContext = context.workflow!;
+
+    if (!workflowContext.resumeData) {
       // First call - suspend
       const requestId = generateId();
-      context.suspend({ requestId });
+      await workflowContext.suspend({ requestId });
       return; // Execution pauses here
     }
 
     // Resumed - use resumeData
-    return { approved: context.resumeData.approved };
+    return { approved: workflowContext.resumeData.approved };
   },
 });
 
-// Resume the workflow/agent
+// Resume the workflow run
 await run.resume({
   resumeData: { approved: true },
 });
@@ -413,6 +432,7 @@ DATABASE_URL=postgresql://postgres:password@localhost:5432/mastra
 
 ```typescript
 const storage = new PostgresStore({
+  id: "pg-storage",
   connectionString: process.env.DATABASE_URL,
 });
 await storage.init(); // Creates tables if needed
@@ -482,16 +502,16 @@ Error: Invalid model format
 
 ```typescript
 const agent = new Agent({
-  model: "openai/gpt-5.4", // ✅ Correct
-  // NOT: model: 'gpt-5.4'       // ❌ Missing provider
+  model: "openai/gpt-6.2-sol", // ✅ Correct
+  // NOT: model: 'gpt-6.2-sol'       // ❌ Missing provider
 });
 ```
 
 **Common models**:
 
-- OpenAI: `openai/gpt-5.4`, `openai/gpt-5-mini`
-- Anthropic: `anthropic/claude-sonnet-4-5`, `anthropic/claude-haiku-4-5`, `anthropic/claude-opus-4-6`
-- Google: `google/gemini-2.5-pro`, `google/gemini-2.5-flash`
+- OpenAI: `openai/gpt-6.2-sol`, `openai/gpt-6.2-astra`, `openai/gpt-6-luna`
+- Anthropic: `anthropic/claude-sonnet-5-5`, `anthropic/claude-haiku-5-5`, `anthropic/claude-opus-5-5`
+- Google: `google/gemini-4-neon`, `google/gemini-4-hydrogen`, `google/gemini-4-carbon`
 
 **Use embedded docs to verify**:
 
@@ -533,5 +553,5 @@ npx tsc --showConfig
 
 1. **Check embedded docs**: Check embedded docs (see `embedded-docs.md`)
 2. **Search documentation**: [mastra.ai/docs](https://mastra.ai/docs)
-3. **Check version compatibility**: Ensure all @mastra packages are same version
+3. **Check version compatibility**: Ensure installed @mastra packages satisfy each other's peer dependency ranges (versions differ between packages; `npm ls` reports invalid peers)
 4. **File an issue**: [github.com/mastra-ai/mastra](https://github.com/mastra-ai/mastra)

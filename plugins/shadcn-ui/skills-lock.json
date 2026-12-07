@@ -1,19 +1,19 @@
 {
-  "version": 2,
   "skills": {
     "migrate-radix-to-base": {
-      "source": "shadcn/ui",
-      "sourceType": "github",
-      "skillPath": "skills/migrate-radix-to-base/SKILL.md",
+      "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
       "computedHash": "7644de21e9aa533904def58c30f809ae6574c3cabc6396ab8b03dee751e8ffbe",
-      "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"
+      "skillPath": "skills/migrate-radix-to-base/SKILL.md",
+      "source": "shadcn/ui",
+      "sourceType": "github"
     },
     "shadcn": {
-      "source": "shadcn/ui",
-      "sourceType": "github",
+      "commit": "e4734c7c1a09272e5fad0713cee2b35979eedad4",
+      "computedHash": "4dee4ec2edcaf15a52f1a9288e35695376dfebc601a942277a96fa4eb40f1ef9",
       "skillPath": "skills/shadcn/SKILL.md",
-      "computedHash": "388962d16c7a4f13aaeee0d8f128e50a87df8553d42ef7988c39c0e1c74a40e8",
-      "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"
+      "source": "shadcn/ui",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

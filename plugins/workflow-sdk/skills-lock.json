@@ -1,26 +1,26 @@
 {
-  "version": 2,
   "skills": {
     "migrating-to-workflow-sdk": {
-      "source": "vercel/workflow",
-      "sourceType": "github",
+      "commit": "5382eb33794c83aafd5fb1131aa88558b7167cf1",
+      "computedHash": "ea8ded856813660adc910260393659a7d937a105ad2fe12a4b575c19d7812716",
       "skillPath": "skills/migrating-to-workflow-sdk/SKILL.md",
-      "computedHash": "d58ab958894b61756a8e40af022623d854c5694ad5bc8c14ccafad2a73f0f49a",
-      "commit": "67e7ebed1c7a520354b40eeeda24fdb5c5e68aaf"
+      "source": "vercel/workflow",
+      "sourceType": "github"
     },
     "workflow": {
-      "source": "vercel/workflow",
-      "sourceType": "github",
+      "commit": "5382eb33794c83aafd5fb1131aa88558b7167cf1",
+      "computedHash": "ef8f46123c30905732c0970825525a8b85d25956c300aa1c59441bd5f531c6e1",
       "skillPath": "skills/workflow/SKILL.md",
-      "computedHash": "366f280f27ed290b43d08dd2cebdb8c88b21333e0275a87f4a9ea7fa084c981c",
-      "commit": "67e7ebed1c7a520354b40eeeda24fdb5c5e68aaf"
+      "source": "vercel/workflow",
+      "sourceType": "github"
     },
     "workflow-init": {
-      "source": "vercel/workflow",
-      "sourceType": "github",
-      "skillPath": "skills/workflow-init/SKILL.md",
+      "commit": "67e7ebed1c7a520354b40eeeda24fdb5c5e68aaf",
       "computedHash": "e21b7fe0aeab17c7ea1762b6fa51c855ee13b8c3990588ecea5c693271406b06",
-      "commit": "67e7ebed1c7a520354b40eeeda24fdb5c5e68aaf"
+      "skillPath": "skills/workflow-init/SKILL.md",
+      "source": "vercel/workflow",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

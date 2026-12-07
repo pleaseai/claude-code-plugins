@@ -1,33 +1,33 @@
 {
-  "version": 2,
   "skills": {
     "orpc": {
-      "source": "middleapi/orpc",
-      "sourceType": "github",
+      "commit": "c8acdc553aec633c983188049d7cad0a37911eac",
+      "computedHash": "6ee0f07ce86ab33760820abaeb912314a5d87b0b0be3e3b04462dc2e517284d5",
       "skillPath": "skills/orpc/SKILL.md",
-      "computedHash": "a3302085fd67b71569fd18acc9c62e060c16b6d20eafab400149d5fbcb3c384d",
-      "commit": "34e1142eceb627a95667ce827e7db5878305c95c"
+      "source": "middleapi/orpc",
+      "sourceType": "github"
     },
     "orpc-contract": {
-      "source": "middleapi/orpc",
-      "sourceType": "github",
-      "skillPath": "skills/orpc-contract/SKILL.md",
+      "commit": "34e1142eceb627a95667ce827e7db5878305c95c",
       "computedHash": "2155106e4e74de121dad983c1a34cbde073f793ad6fe52a1fbc8bdd2f0c0ae91",
-      "commit": "34e1142eceb627a95667ce827e7db5878305c95c"
+      "skillPath": "skills/orpc-contract/SKILL.md",
+      "source": "middleapi/orpc",
+      "sourceType": "github"
     },
     "orpc-migrate": {
-      "source": "middleapi/orpc",
-      "sourceType": "github",
-      "skillPath": "skills/orpc-migrate/SKILL.md",
+      "commit": "34e1142eceb627a95667ce827e7db5878305c95c",
       "computedHash": "f10551e07d785d531b39348443a582313a9d0399c914f6840f13b3d660bf3372",
-      "commit": "34e1142eceb627a95667ce827e7db5878305c95c"
+      "skillPath": "skills/orpc-migrate/SKILL.md",
+      "source": "middleapi/orpc",
+      "sourceType": "github"
     },
     "orpc-openapi": {
-      "source": "middleapi/orpc",
-      "sourceType": "github",
-      "skillPath": "skills/orpc-openapi/SKILL.md",
+      "commit": "34e1142eceb627a95667ce827e7db5878305c95c",
       "computedHash": "f543eebbe44aa6665a146a77b6ea2a8aa576697fccde696e164c2bd4f52fe50f",
-      "commit": "34e1142eceb627a95667ce827e7db5878305c95c"
+      "skillPath": "skills/orpc-openapi/SKILL.md",
+      "source": "middleapi/orpc",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
