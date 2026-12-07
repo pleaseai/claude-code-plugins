@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, realpathSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -8,19 +8,55 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 function findRegistryPath() {
   const rel = join('node_modules', '@mastra', 'core', 'dist', 'provider-registry.json');
-  // Walk up from script location to find project root with node_modules
+  // Resolve like Node does from the caller's directory first, so an app uses its own install.
+  const cwd = process.cwd();
+  for (let dir = cwd; ; dir = dirname(dir)) {
+    const candidate = join(dir, rel);
+    if (existsSync(candidate)) return candidate;
+    if (dirname(dir) === dir) break;
+  }
+
+  // Fall back to walking up from the script location.
   let dir = __dirname;
   for (let i = 0; i < 10; i++) {
+    const p = join(dir, rel);
+    if (existsSync(p)) return p;
+    dir = dirname(dir);
+  }
+
+  // Package managers with isolated linkers expose dependencies inside each workspace.
+  // The depth limit covers apps/* and packages/@scope/* layouts without walking a whole disk.
+  const maxSearchDepth = 4;
+  const matches = new Map();
+  const directoriesToSearch = [{ dir: cwd, depth: 0 }];
+  for (let index = 0; index < directoriesToSearch.length; index++) {
+    const { dir, depth } = directoriesToSearch[index];
+    const candidate = join(dir, rel);
+    if (existsSync(candidate)) {
+      const realPath = realpathSync(candidate);
+      if (!matches.has(realPath)) matches.set(realPath, candidate);
+    }
+    if (depth === maxSearchDepth) continue;
+
     try {
-      const p = join(dir, rel);
-      readFileSync(p, "utf-8");
-      return p;
+      for (const entry of readdirSync(dir, { withFileTypes: true })) {
+        if (entry.isDirectory() && entry.name !== "node_modules" && !entry.name.startsWith(".")) {
+          directoriesToSearch.push({ dir: join(dir, entry.name), depth: depth + 1 });
+        }
+      }
     } catch {
-      dir = dirname(dir);
+      continue;
     }
   }
-  // Fall back to cwd
-  return join(process.cwd(), rel);
+
+  if (matches.size > 1) {
+    console.error("Error: Multiple @mastra/core installations found:");
+    for (const path of matches.values()) console.error(`  ${path}`);
+    console.error("Run this command from the application directory you intend to use.");
+    process.exit(1);
+  }
+
+  return matches.values().next().value ?? join(cwd, rel);
 }
 
 function loadRegistry() {

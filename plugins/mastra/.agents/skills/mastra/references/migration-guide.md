@@ -29,8 +29,8 @@ After identifying breaking changes, verify the new APIs:
 **Check your installed version:**
 
 ```bash
-cat node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json | grep '"ApiName"'
-cat node_modules/@mastra/core/dist/[path-from-source-map]
+grep -A4 '"ApiName"' node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json
+cat node_modules/@mastra/core/[path-from-source-map]
 ```
 
 See [`embedded-docs.md`](embedded-docs.md) for detailed lookup instructions.
@@ -51,8 +51,9 @@ npm list @mastra/core
 # Use WebFetch: https://mastra.ai/llms.txt
 # Find relevant migration section
 
-# 3. Update dependencies
-npm install @mastra/core@latest @mastra/memory@latest @mastra/rag@latest mastra@latest
+# 3. Update the Mastra packages the project already uses
+npm ls --depth=0 | grep -E "@mastra/|mastra@"
+npm install @mastra/core@latest mastra@latest  # plus each installed @mastra/* package, e.g. @mastra/pg@latest
 
 # 4. Run automated migration (if available)
 npx @mastra/codemod@latest v1  # or whatever version
@@ -63,9 +64,9 @@ cat node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json
 # 6. Fix breaking changes using embedded docs lookup
 # See embedded-docs.md for how to look up each API
 
-# 7. Test
-npm run dev
+# 7. Test (run tests first; `npm run dev` keeps running)
 npm test
+npm run dev
 ```
 
 ## Common migration patterns
@@ -88,8 +89,8 @@ This will list:
 1. **Find the old API** in your code
 2. **Look up the new API** using embedded docs:
    ```bash
-   cat node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json | grep '"NewApi"'
-   cat node_modules/@mastra/core/dist/[path]
+   grep -A4 '"NewApi"' node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json
+   cat node_modules/@mastra/core/[path]
    ```
 3. **Update your code** based on the type signatures
 4. **Test** the change
@@ -101,18 +102,22 @@ This will list:
 **Look up current signature:**
 
 ```bash
-cat node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json | grep '"createTool"'
+grep -A4 '"createTool"' node_modules/@mastra/core/dist/docs/assets/SOURCE_MAP.json
 cat node_modules/@mastra/core/dist/tools/tool.d.ts
 ```
 
 **Update based on type definition:**
 
 ```typescript
-// Old (from docs)
-execute: async (input) => { ... }
+// Old: input nested under `context`
+execute: async ({ context }) => {
+  const city = context.location;
+}
 
-// New (from embedded docs)
-execute: async (inputData, context) => { ... }
+// New: first argument is the input itself
+execute: async (inputData, context) => {
+  const city = inputData.location;
+}
 ```
 
 ## Pre-migration checklist

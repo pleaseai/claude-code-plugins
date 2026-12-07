@@ -1,89 +1,89 @@
 {
-  "version": 2,
   "skills": {
     "apple": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/apple/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "ba72da49b24018cbc597069e71762c6cc5b924d589ae17f90b51b2c981dd90b3",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/apple/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "aws": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/aws/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "5cecae0fc72bfd8f00d135fbc8119c150e5d02daffdb00547a65312d50061209",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/aws/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "emulate": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
+      "commit": "0c31eea073437024bae5c6ebf5361dd5bfa47af1",
+      "computedHash": "846b5ddd545b59a2544847f14ca277afc22f1c79fb209586b9b6ca6954e7edfb",
       "skillPath": "skills/emulate/SKILL.md",
-      "computedHash": "19879f745b890fd2d5694fc3338d3ff4cbae29129bf67a307de26429f01b8f42",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "github": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
+      "commit": "0c31eea073437024bae5c6ebf5361dd5bfa47af1",
+      "computedHash": "81f26c39b9c4849a5805bb1d2fa95dc2a8ade68a843801792d42be840d57f181",
       "skillPath": "skills/github/SKILL.md",
-      "computedHash": "ed37b50904513cce05b7136c1b83caf5dc83aa1e7fcd438a8ff260f237a602cb",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "google": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/google/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "84cad32a42848ff6870059707c724e61e847b1368955dbf36d7e53f37c1abed2",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/google/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "linear": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/linear/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "56629b9a06e221484809cbc379acb670ae404c56d474993c7bbc5e0af181e83a",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/linear/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "microsoft": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
+      "commit": "0c31eea073437024bae5c6ebf5361dd5bfa47af1",
+      "computedHash": "02a62b6ef7899f443dbedc05c937d393606641ff571f8a008e032f405397a6cf",
       "skillPath": "skills/microsoft/SKILL.md",
-      "computedHash": "09f58a518a56c1520a95bf6cd85d9ae0a637c7a71e13809a20962d1cea394561",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "next": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
+      "commit": "0c31eea073437024bae5c6ebf5361dd5bfa47af1",
+      "computedHash": "a0809d62049b99a1a5a7e3c504a100e566fc1c7ffa008a9e23fde3e7d62d0fc4",
       "skillPath": "skills/next/SKILL.md",
-      "computedHash": "6d196f130bce5ee422fbd5d123b2426acf4d6cf7cbce43d5b500542011e5c6a8",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "resend": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/resend/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "577425b04d61d59fbf19368cd13f41c437e3593c63ad0681c560dbdca42e0a7a",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/resend/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "slack": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/slack/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "9489ddd99d31b6a1c6d3f6f8aaa7eedd4cf04165420ed04742f1ff7812c4f696",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/slack/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "stripe": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/stripe/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "271e3927dd2df891356e37959398f4f401958a5152eb48baec243547dca3c252",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/stripe/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     },
     "vercel": {
-      "source": "vercel-labs/emulate",
-      "sourceType": "github",
-      "skillPath": "skills/vercel/SKILL.md",
+      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f",
       "computedHash": "8f39b21635d178601e1f08469f5d3ec4347bc9c1efc9ea53e332fd48dca5dfeb",
-      "commit": "8c0306cf59a625a0b4b9b8ed96223ea9b6ecec3f"
+      "skillPath": "skills/vercel/SKILL.md",
+      "source": "vercel-labs/emulate",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

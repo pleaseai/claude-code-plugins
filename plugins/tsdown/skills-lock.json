@@ -1,19 +1,19 @@
 {
-  "version": 2,
   "skills": {
     "tsdown": {
-      "source": "rolldown/tsdown",
-      "sourceType": "github",
+      "commit": "6dd01d7e6ca63a185154e1980ec814219de9b3de",
+      "computedHash": "5afb90135fbc35697e4289a989a7952e1d370985bd0125b9c16c66cb4324c4b4",
       "skillPath": "skills/tsdown/SKILL.md",
-      "computedHash": "8b3e83ebcdf1a162cd15424c17999b38f8061302eac75bc8d38f66473258f7b6",
-      "commit": "1a93eadfa26388a6be7f7bd1a5d0f87a03eccb58"
+      "source": "rolldown/tsdown",
+      "sourceType": "github"
     },
     "tsdown-migrate": {
-      "source": "rolldown/tsdown",
-      "sourceType": "github",
-      "skillPath": "skills/tsdown-migrate/SKILL.md",
+      "commit": "1a93eadfa26388a6be7f7bd1a5d0f87a03eccb58",
       "computedHash": "e89b157e6c2418f9746689f942af78848648218fb146d1da67d6403b52d4e44b",
-      "commit": "1a93eadfa26388a6be7f7bd1a5d0f87a03eccb58"
+      "skillPath": "skills/tsdown-migrate/SKILL.md",
+      "source": "rolldown/tsdown",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

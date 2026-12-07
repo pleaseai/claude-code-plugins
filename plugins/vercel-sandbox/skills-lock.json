@@ -1,12 +1,12 @@
 {
-  "version": 2,
   "skills": {
     "sandbox": {
-      "source": "vercel/sandbox",
-      "sourceType": "github",
+      "commit": "ca29425240ae924a8d15977dbd0fa67497601cd2",
+      "computedHash": "c2eea420990668a253cabf40b295b2acadccad5c5f253671d18f32b5065131eb",
       "skillPath": "skills/sandbox/SKILL.md",
-      "computedHash": "bcd238c0e4f29a1b39a7db7665aab683497123f6e4eb982e01af77168af6e034",
-      "commit": "a6f070c49152e102971784bbf09244cc0b729f8c"
+      "source": "vercel/sandbox",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
