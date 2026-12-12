@@ -1367,6 +1367,20 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nymphar-ai/lead-scorer-plugin.git",
+        "path": "./plugins/lead-scorer-outreach",
+        "sha": "466f8005185bf2b3d2c2374ed349e2d2b78a9020"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
