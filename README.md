@@ -103,7 +103,7 @@ Official Slack plugin — work with your Slack workspace through the hosted Slac
 #### Lead Scorer Outreach
 Run B2B customer acquisition from your AI agent. The plugin connects to the hosted Lead Scorer MCP server over OAuth and adds 32 skills for market monitoring, LinkedIn scheduling, prospect qualification, outbound drafts, and following opportunities through close. A free Lead Scorer workspace includes a CRM for up to 50 leads and access to the MCP. Some enrichment tools consume credits.
 
-**Install:** `/plugin install lead-scorer-outreach@pleaseai` | **Repository:** [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin/tree/main/plugins/lead-scorer-outreach) | **Setup:** [Lead Scorer MCP guide](https://lead-scorer.com/docs/mcp)
+**Install:** `/plugin install lead-scorer-outreach@pleaseai` | **Repository:** [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin/tree/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach) | **Setup:** [Lead Scorer MCP guide](https://lead-scorer.com/docs/mcp)
 
 #### ASK
 ASK (Agent Skills Kit) — AI agent skills for managing library documentation registry entries.
