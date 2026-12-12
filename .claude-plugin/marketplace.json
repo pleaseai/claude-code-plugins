@@ -1843,6 +1843,31 @@
           ]
         }
       }
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "description": "Run B2B customer acquisition from your AI agent. Monitor market posts and comments, schedule approved LinkedIn content, score and qualify prospects, prepare outbound drafts, and track opportunities through close. Includes 32 skills and the hosted Lead Scorer MCP server with OAuth.",
+      "version": "1.0.26",
+      "category": "productivity",
+      "keywords": ["lead-scorer", "crm", "market-monitoring", "linkedin", "sales", "mcp"],
+      "tags": ["mcp", "skills", "productivity"],
+      "source": {
+        "source": "git-subdir",
+        "url": "nymphar-ai/lead-scorer-plugin",
+        "path": "plugins/lead-scorer-outreach",
+        "sha": "466f8005185bf2b3d2c2374ed349e2d2b78a9020"
+      },
+      "author": {
+        "name": "Nymphar.AI",
+        "url": "https://lead-scorer.com"
+      },
+      "homepage": "https://lead-scorer.com/plugin",
+      "relevance": {
+        "topic": "Lead Scorer",
+        "signals": {
+          "hosts": ["lead-scorer.com", "mcp.lead-scorer.com"]
+        }
+      }
     }
   ]
 }
