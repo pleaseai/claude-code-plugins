@@ -3,7 +3,7 @@ name: migrating-to-workflow-sdk
 description: Migrates Temporal, Inngest, Trigger.dev, and AWS Step Functions workflows to the Workflow SDK. Use when porting Activities, Workers, Signals, step.run(), step.waitForEvent(), Trigger.dev tasks / wait.forToken / triggerAndWait, ASL JSON state machines, Task/Choice/Wait/Parallel states, task tokens, or child workflows. For Inngest, runs the `workflow migrate inngest` codemod first and finishes what it leaves as TODOs.
 metadata:
   author: Vercel Inc.
-  version: '0.4.0'
+  version: '0.4.1'
 ---
 
 # Migrating to the Workflow SDK
@@ -42,7 +42,7 @@ Use this skill when converting an existing orchestration system to the Workflow 
 - Never pair `createWebhook()` with `resumeHook()`, and never pass `token:` to `createWebhook()`.
 - Call `start()` directly in the workflow for child runs, keep the returned `Run`, and `await run.returnValue` for the result. Call `getRun()` only inside a `"use step"` function.
 - When `step.run()`-style closures become `"use step"` functions, pass every variable the closure read from the enclosing function as an argument. A closure that assigns to such a variable must return the new value instead.
-- For duplicate-start protection (Inngest `idempotency`, Trigger.dev `idempotencyKey`, Temporal workflow IDs), use `start(wf, args, { experimental_hook: { token } })`.
+- For duplicate-start protection (Inngest `idempotency`, Trigger.dev `idempotencyKey`, Temporal workflow IDs), use `start(wf, args, { hook: { token } })`.
 - Use `getStepMetadata().stepId` as the idempotency key for external writes.
 - Use `getWritable()` in workflow context to obtain the stream, but interact with it (write, close) only inside `"use step"` functions.
 - Prefer rollback stacks for multi-step compensation.

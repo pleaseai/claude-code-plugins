@@ -2,7 +2,7 @@
 
 Hovercards provide an interactive preview of content when a user expresses interest in a link (via hover or focus). This is shown to users before they navigate, and either provides the user with the content they need or helps verify that the link will contain the content they are looking for.
 
-If you need plain-text, non-interactive tooltips rather than structured link previews, see `interest-triggered-tooltips` (via `npx -y modern-web-guidance@latest retrieve "interest-triggered-tooltips"`).
+If you need plain-text, non-interactive tooltips rather than structured link previews, see `tooltip` (via `npx -y modern-web-guidance@latest retrieve "tooltip"`).
 
 ## 1. Triggering the hovercard
 
@@ -239,6 +239,15 @@ Caveats when using the polyfill:
 [popover]:is(:popover-open, .\:popover-open) {
   display: block;
 }
+```
+
+The polyfill patches `querySelector`, `querySelectorAll`, `matches`, and `closest` on documents and elements to match the `.\:popover-open` class when `:popover-open` is queried, so you do not need to list both.
+
+```js
+// Good:
+const isOpen = element.matches(':popover-open');
+// Bad:
+const isOpen = element.matches(':popover-open, .\:popover-open');
 ```
 
 To prevent popovers from showing before the polyfill loads, hide them with CSS:

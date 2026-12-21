@@ -6,7 +6,8 @@ description: Provides guidance on developing AI-powered applications using
   in Python, upgrading from Genkit 0.12, or debugging Genkit imports, config
   errors, or traces. Don't use for Genkit in JavaScript/TypeScript, Go, or Dart.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
+  publisher: google
   category: AiAndMachineLearning
 ---
 # Genkit Python

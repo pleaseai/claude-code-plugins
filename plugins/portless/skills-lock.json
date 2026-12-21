@@ -1,12 +1,12 @@
 {
-  "version": 2,
   "skills": {
     "portless": {
-      "source": "vercel-labs/portless",
-      "sourceType": "github",
+      "commit": "419d7bceaf77f11766849f130387e57a0919ff8a",
+      "computedHash": "5f62cb81689fcf4f7f14fdcb2bc3e283f7d57d7645f69bb260bb99185d16d02d",
       "skillPath": "skills/portless/SKILL.md",
-      "computedHash": "13bc1e33f01e4a3c40d3791e4b4eebfd9b0cd0ba017dffa11c42514e0a7ac654",
-      "commit": "83ed9d00cfdf352ea5056d31e9da774868c857c7"
+      "source": "vercel-labs/portless",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
