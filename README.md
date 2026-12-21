@@ -100,6 +100,11 @@ Official Slack plugin — work with your Slack workspace through the hosted Slac
 
 **Install:** `/plugin install slack@pleaseai` | **Repository:** [slackapi/slack-skills-plugin](https://github.com/slackapi/slack-skills-plugin)
 
+#### Health Vietnam
+Evidence-based multilingual health plugin combining 5 `CC-BY-4.0` skills (medical Q&A, lab interpretation, WHO Asia-Pacific nutrition, maternal/family wellness, and 8-language Southeast Asia health navigation) with Health Vietnam's zero-auth Streamable HTTP MCP server (12 read-only tools, 60 stateless calculators, 52 quiz methodologies, and 134,700+ Vietnam medical facilities; educational reference only, non-PHI).
+
+**Install:** `/plugin install health-vietnam@pleaseai` | **Repository:** [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)
+
 #### ASK
 ASK (Agent Skills Kit) — AI agent skills for managing library documentation registry entries.
 
