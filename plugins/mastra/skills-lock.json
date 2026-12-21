@@ -1,12 +1,12 @@
 {
-  "version": 2,
   "skills": {
     "mastra": {
-      "source": "mastra-ai/skills",
-      "sourceType": "github",
+      "commit": "fc6cd396f9f9eddd4ff2005b63e783868e4c9677",
+      "computedHash": "2b7bd719ea1a76c2c84cbcef702024ed0475c57db932709ddbd6f6d0c8fccf4a",
       "skillPath": "skills/mastra/SKILL.md",
-      "computedHash": "f38fc9bd7116a595ee21c547f04d7bb74a73dcd85177bb9d8ab63bc19d5ee361",
-      "commit": "3f7ff836aa30afdb8f87cd63469ee3ce2833dfeb"
+      "source": "mastra-ai/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

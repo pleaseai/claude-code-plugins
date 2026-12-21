@@ -1,33 +1,33 @@
 {
-  "version": 2,
   "skills": {
     "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
+      "commit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
+      "computedHash": "36cf8ad2cbff53497cd8d3033903cd1f4221f89d26c1c975a7fef01a2e630172",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
-      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91"
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     },
     "dogfood": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "skillPath": "skill-data/dogfood/SKILL.md",
+      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
       "computedHash": "098f814c7985901a6aaa8ee3863d9dc8dca5b28d4f83612e8d24f644cb2227b0",
-      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91"
+      "skillPath": "skill-data/dogfood/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     },
     "electron": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "skillPath": "skill-data/electron/SKILL.md",
+      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
       "computedHash": "3e2e11f65e09b8e0e558f23113ceb14f944d1b236a6d79a4cf4189e198569a82",
-      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91"
+      "skillPath": "skill-data/electron/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     },
     "slack": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "skillPath": "skill-data/slack/SKILL.md",
+      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
       "computedHash": "b40e18cbc7c6402581767f9547f661e1d4013ecd7af5bfb819cd5d037257b0ef",
-      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91"
+      "skillPath": "skill-data/slack/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

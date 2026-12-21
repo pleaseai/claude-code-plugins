@@ -1,26 +1,26 @@
 {
-  "version": 2,
   "skills": {
     "analyze-logs": {
-      "source": "evloghq/evlog",
-      "sourceType": "github",
+      "commit": "6bbd5f25477691631efe4c2639a8a0b8b4b310f0",
+      "computedHash": "a7490f3728021a78e0ce56715a30f7c6abf48c06de2a04e70be2c5d91c64eca6",
       "skillPath": "skills/analyze-logs/SKILL.md",
-      "computedHash": "7eb0c4aa4c517767bec18b858523c9021485d054b7ecae0d4f9fb6e428b0c8ff",
-      "commit": "9d60084c079a36243a61a82abb8cc336996f1936"
+      "source": "evloghq/evlog",
+      "sourceType": "github"
     },
     "build-audit-logs": {
-      "source": "evloghq/evlog",
-      "sourceType": "github",
+      "commit": "6bbd5f25477691631efe4c2639a8a0b8b4b310f0",
+      "computedHash": "e15ab42e225feedb0e1fb85cef3b9b325895f99e48ef9decdd42c385684eafcf",
       "skillPath": "skills/build-audit-logs/SKILL.md",
-      "computedHash": "8bbbb575aa15977228e7246bb702537bc3d0304cf8b88bfd52909738fce636fa",
-      "commit": "9d60084c079a36243a61a82abb8cc336996f1936"
+      "source": "evloghq/evlog",
+      "sourceType": "github"
     },
     "review-logging-patterns": {
-      "source": "evloghq/evlog",
-      "sourceType": "github",
+      "commit": "6bbd5f25477691631efe4c2639a8a0b8b4b310f0",
+      "computedHash": "c35cfe90832bb6b9f4e7184b2d6ae4ff642dea51155151695286f9159dcbf06e",
       "skillPath": "skills/review-logging-patterns/SKILL.md",
-      "computedHash": "86b4874393b7d083654fb761583a3beab54fb0e27deb6308831800e07b77c27e",
-      "commit": "9d60084c079a36243a61a82abb8cc336996f1936"
+      "source": "evloghq/evlog",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

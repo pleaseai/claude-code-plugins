@@ -1,33 +1,33 @@
 {
-  "version": 2,
   "skills": {
     "developing-genkit-dart": {
-      "source": "genkit-ai/skills",
-      "sourceType": "github",
+      "commit": "e2afeed6be3f5812fcbcedd8eada92a93837f792",
+      "computedHash": "437913641a846b6178a754e18b07d3c13b94090f35c98e7cf4f395318b1f5f19",
       "skillPath": "skills/developing-genkit-dart/SKILL.md",
-      "computedHash": "f3e611da6654452f225f8c3e4abd2ff27726eed42049e7639f35f63853ff2478",
-      "commit": "d12c988b141a0a50ab2d895733204a37b5192793"
+      "source": "genkit-ai/skills",
+      "sourceType": "github"
     },
     "developing-genkit-go": {
-      "source": "genkit-ai/skills",
-      "sourceType": "github",
+      "commit": "e2afeed6be3f5812fcbcedd8eada92a93837f792",
+      "computedHash": "e00ba2638d32e5245fbcba16de36d165a88a1c8632fd6b684653de767b98db7b",
       "skillPath": "skills/developing-genkit-go/SKILL.md",
-      "computedHash": "514c0e4d5685202688681cf59f53417502f721709f86849613b45a7494366dd6",
-      "commit": "d12c988b141a0a50ab2d895733204a37b5192793"
+      "source": "genkit-ai/skills",
+      "sourceType": "github"
     },
     "developing-genkit-js": {
-      "source": "genkit-ai/skills",
-      "sourceType": "github",
+      "commit": "e2afeed6be3f5812fcbcedd8eada92a93837f792",
+      "computedHash": "801a305ae380eabf9a764a7252c165271dba1b9ccabdafecc5bc1f4a3f6b1654",
       "skillPath": "skills/developing-genkit-js/SKILL.md",
-      "computedHash": "c5f719f36ad09b0d4e6b66315be222a41e964fd7f849f91b99c95c32a1a74936",
-      "commit": "d12c988b141a0a50ab2d895733204a37b5192793"
+      "source": "genkit-ai/skills",
+      "sourceType": "github"
     },
     "developing-genkit-python": {
-      "source": "genkit-ai/skills",
-      "sourceType": "github",
+      "commit": "e2afeed6be3f5812fcbcedd8eada92a93837f792",
+      "computedHash": "dcb5d82fddf238672d9e6676a302479f73a85de85034093a751b9d2dd846ca4d",
       "skillPath": "skills/developing-genkit-python/SKILL.md",
-      "computedHash": "6a2b0737dfd63fb82b9523547fb6c17aaa703b9fecb4a96523a2cb64ef330ee8",
-      "commit": "d12c988b141a0a50ab2d895733204a37b5192793"
+      "source": "genkit-ai/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
